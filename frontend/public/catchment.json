@@ -1,0 +1,21 @@
+{
+"type": "FeatureCollection",
+"name": "junctions",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::32643" } },
+"features": [
+{ "type": "Feature", "properties": { "ID": 1, "TYPE": "Outlet", "ORDER": 1, "BASIN": 1 }, "geometry": { "type": "Point", "coordinates": [ 860318.074131106026471, 1935854.013083569938317, 576.107177734375 ] } },
+{ "type": "Feature", "properties": { "ID": 2, "TYPE": "Outlet", "ORDER": 1, "BASIN": 2 }, "geometry": { "type": "Point", "coordinates": [ 862292.089327148045413, 1935973.650368178496137, 555.1597900390625 ] } },
+{ "type": "Feature", "properties": { "ID": 3, "TYPE": "Outlet", "ORDER": 1, "BASIN": 3 }, "geometry": { "type": "Point", "coordinates": [ 861065.807159909862094, 1936093.287652787053958, 563.1790771484375 ] } },
+{ "type": "Feature", "properties": { "ID": 4, "TYPE": "Spring", "ORDER": 1, "BASIN": 0 }, "geometry": { "type": "Point", "coordinates": [ 860946.169875301187858, 1936183.015616243472323, 563.425048828125 ] } },
+{ "type": "Feature", "properties": { "ID": 5, "TYPE": "Outlet", "ORDER": 1, "BASIN": 4 }, "geometry": { "type": "Point", "coordinates": [ 860078.799561888794415, 1936422.290185460820794, 573.43878173828125 ] } },
+{ "type": "Feature", "properties": { "ID": 6, "TYPE": "Spring", "ORDER": 1, "BASIN": 0 }, "geometry": { "type": "Point", "coordinates": [ 859660.069065758609213, 1936482.108827765099704, 576.1851806640625 ] } },
+{ "type": "Feature", "properties": { "ID": 7, "TYPE": "Outlet", "ORDER": 1, "BASIN": 5 }, "geometry": { "type": "Point", "coordinates": [ 859689.978386910748668, 1936482.108827765099704, 576.1373291015625 ] } },
+{ "type": "Feature", "properties": { "ID": 8, "TYPE": "Outlet", "ORDER": 1, "BASIN": 6 }, "geometry": { "type": "Point", "coordinates": [ 861095.716481062001549, 1936571.83679122151807, 566.42156982421875 ] } },
+{ "type": "Feature", "properties": { "ID": 9, "TYPE": "Outlet", "ORDER": 1, "BASIN": 7 }, "geometry": { "type": "Point", "coordinates": [ 859689.978386910748668, 1936841.020681591005996, 580.18804931640625 ] } },
+{ "type": "Feature", "properties": { "ID": 10, "TYPE": "Spring", "ORDER": 1, "BASIN": 0 }, "geometry": { "type": "Point", "coordinates": [ 859749.797029215143993, 1937020.476608503842726, 580.5977783203125 ] } },
+{ "type": "Feature", "properties": { "ID": 11, "TYPE": "Spring", "ORDER": 1, "BASIN": 0 }, "geometry": { "type": "Point", "coordinates": [ 860736.804627236095257, 1937020.476608503842726, 576.0853271484375 ] } },
+{ "type": "Feature", "properties": { "ID": 12, "TYPE": "Outlet", "ORDER": 1, "BASIN": 8 }, "geometry": { "type": "Point", "coordinates": [ 861155.535123366280459, 1937110.204571960261092, 575.2083740234375 ] } },
+{ "type": "Feature", "properties": { "ID": 13, "TYPE": "Outlet", "ORDER": 1, "BASIN": 9 }, "geometry": { "type": "Point", "coordinates": [ 859809.615671519422904, 1937259.751177721191198, 582.44561767578125 ] } },
+{ "type": "Feature", "properties": { "ID": 14, "TYPE": "Spring", "ORDER": 1, "BASIN": 0 }, "geometry": { "type": "Point", "coordinates": [ 859809.615671519422904, 1937439.207104634027928, 586.25164794921875 ] } }
+]
+}

@@ -31,14 +31,14 @@ export default function Overview() {
   const [customLoading, setCustomLoading] = useState(false);
 
   useEffect(() => {
-    axios.get(`http://127.0.0.1:8000/api/yearly-projections?year=${selectedYear}`)
+    axios.get(`/api/yearly-projections?year=${selectedYear}`)
       .then(res => setData(res.data))
       .catch(err => console.error("Failed to fetch yearly projections", err));
   }, [selectedYear]);
 
   const fetchCustomWarnings = () => {
     setCustomLoading(true);
-    axios.get(`http://127.0.0.1:8000/api/warnings?start_date=${customStart}&end_date=${customEnd}`)
+    axios.get(`/api/warnings?start_date=${customStart}&end_date=${customEnd}`)
       .then(res => setCustomWarnings(res.data.warnings || []))
       .catch(err => {
         console.error("Failed to fetch custom warnings", err);
